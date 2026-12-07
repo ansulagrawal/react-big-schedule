@@ -1,5 +1,5 @@
 import type { Dayjs } from 'dayjs';
-import { rrulestr } from 'rrule';
+import { rrulestr } from '../helper/rrule';
 import type { LocaleDayjs } from '../types';
 import type { CalendarEvent, DateRange } from './types';
 import { normalizeEvent, parseTime, toDayjs } from './utils';

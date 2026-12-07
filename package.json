@@ -51,8 +51,8 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "build:lib": "node scripts/build.cjs",
-    "clean": "npx rimraf dist",
+    "build:lib": "bun scripts/build.cjs",
+    "clean": "bun -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
     "check": "biome check .",
     "fix": "biome check --write .",
     "typecheck": "tsc --noEmit"
@@ -64,9 +64,9 @@
     "rrule": "^2.8.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@tailwindcss/cli": "^4.3.5",
-    "@types/react": "^19.3.1",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "fs-extra": "^11.4.1",
     "react": "^19.3.1",
