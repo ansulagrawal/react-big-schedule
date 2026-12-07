@@ -4,11 +4,11 @@ import quarterOfYear from 'dayjs/plugin/quarterOfYear';
 import timezone from 'dayjs/plugin/timezone';
 import utc from 'dayjs/plugin/utc';
 import weekday from 'dayjs/plugin/weekday';
-import { RRuleSet, rrulestr } from 'rrule';
 import { CellUnit, DATE_FORMAT, DATETIME_FORMAT, ViewType } from '../config/default';
 import { getDefaultLabels, getLabel, type LabelKey } from '../config/i18n';
 import config from '../config/scheduler';
 import behaviors, { toDate } from '../helper/behaviors';
+import { RRuleSet, rrulestr } from '../helper/rrule';
 import { normalizeEventEnd, normalizeEventStart } from '../helper/utility';
 import type {
   Behaviors,
