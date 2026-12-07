@@ -5,7 +5,7 @@ const path = require('node:path');
 const run = cmd => execSync(cmd, { stdio: 'inherit' });
 
 const ESM_SPECIFIER_RE =
-  /(\/\/[^\n]*|\/\*[\s\S]*?\*\/|'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*")|(\b(?:import|export)\s+(?:type\s+)?(?:\*\s*(?:as\s+[\w$]+\s*)?|\{[^}]*\}|[\w$]+(?:\s*,\s*(?:\{[^}]*\}|\*\s+as\s+[\w$]+))?)\s+from\s+|\bimport\s*\(\s*|\bimport\s+)(['"])([^'"]+)\3/g;
+  /(\/\/[^\n]*|\/\*[\s\S]*?\*\/|'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*"|`(?:\\.|[^`\\$]|\$(?!\{))*`)|(\b(?:import|export)\s+(?:type\s+)?(?:\*\s*(?:as\s+[\w$]+\s*)?|\{[^}]*\}|[\w$]+(?:\s*,\s*(?:\{[^}]*\}|\*\s+as\s+[\w$]+))?)\s+from\s+|\bimport\s*\(\s*|\bimport\s+)(['"])([^'"]+)\3/g;
 
 function resolveEsmSpecifier(spec, fileDir) {
   if (spec.startsWith('./') || spec.startsWith('../')) {
