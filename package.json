@@ -64,9 +64,9 @@
     "rrule": "^2.8.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@tailwindcss/cli": "^4.3.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "fs-extra": "^11.4.1",
     "react": "^19.3.1",
